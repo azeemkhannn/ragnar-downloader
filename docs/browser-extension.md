@@ -18,8 +18,8 @@ The extension is what makes Ragnar feel like magic in the browser:
 > **Easiest way:** Ragnar guides you through this on first start, and any time from
 > **Settings → Browser integration**, and turns green when the extension connects.
 
-> **Store listings are on the way.** Until Ragnar is in the Chrome Web Store and Firefox
-> Add-ons, add the extension by hand as shown below. It takes about a minute.
+> **Chrome Web Store listing is on the way.** Until then, Chrome-based browsers add the
+> extension by hand as shown below; it takes about a minute. Firefox installs it in one click.
 
 ## Chrome, Edge, Brave, Opera, Vivaldi, Helium
 
@@ -37,6 +37,16 @@ A copy added by hand doesn't update by itself: after a Ragnar update, click ↻ 
 the extensions page.
 
 ## Firefox, Zen and Waterfox
+
+**[Install Ragnar's Firefox add-on](https://azeemkhannn.github.io/ragnar-downloader/firefox/ragnar-firefox.xpi)**
+(Firefox 140 or later)
+
+1. Open the link above in Firefox, Zen or Waterfox.
+2. Firefox asks whether to add Ragnar: click **Add**.
+3. Click the Ragnar icon in the toolbar — it should say **Connected**.
+
+The add-on is signed by Mozilla and updates itself. It is published by Azee studio on GitHub,
+not listed on the Firefox Add-ons site.
 
 ### Prefer to add it by hand?
 
