@@ -13,6 +13,12 @@ A fast download manager for Windows, Linux and macOS, with browser integration a
 
 ---
 
+![Ragnar Downloader: the download list](screenshots/main-dark.png)
+
+| Light theme | Download a file | Download a video |
+|---|---|---|
+| ![Light theme](screenshots/main-light.png) | ![Download file window](screenshots/download-file.png) | ![Download video window](screenshots/video.png) |
+
 ## Features
 
 * **Fast**: splits each file into many parts and downloads them at the same time.
