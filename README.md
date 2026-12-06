@@ -38,7 +38,7 @@ A fast download manager for Windows, Linux and macOS, with browser integration a
 
 <p align="center">
   <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Windows-x64-setup.exe"><img src="assets/buttons/windows.svg" width="270" height="64" alt="Download for Windows"></a>
-  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Linux-x86_64.AppImage"><img src="assets/buttons/linux.svg" width="270" height="64" alt="Download for Linux (AppImage)"></a>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Linux-x86_64.AppImage"><img src="assets/buttons/linux.svg" width="270" height="64" alt="Download for Linux (App-Image)"></a>
   <br>
   <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-macOS-AppleSilicon.dmg"><img src="assets/buttons/macos-apple-silicon.svg" width="270" height="64" alt="Download for Mac with Apple Silicon"></a>
   <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-macOS-Intel.dmg"><img src="assets/buttons/macos-intel.svg" width="270" height="64" alt="Download for Mac with Intel"></a>
