@@ -1,0 +1,45 @@
+name: Download button files
+
+# Adds copies of the installers without the version in their names, so the download buttons in
+# README.md can link to https://github.com/<repo>/releases/latest/download/<name>.
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v1.3.1
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  copies:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Copy the installers under fixed names
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          set -euo pipefail
+          V=${TAG#v}
+          mkdir work && cd work
+          while read -r from to; do
+            if gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "$from"; then
+              mv "$from" "$to"
+            else
+              echo "::warning::$from is not in the release"
+            fi
+          done <<LIST
+          Ragnar_${V}_x64-setup.exe Ragnar-Windows-x64-setup.exe
+          Ragnar-${V}-windows-x64-portable.zip Ragnar-Windows-x64-portable.zip
+          Ragnar_${V}_aarch64.dmg Ragnar-macOS-AppleSilicon.dmg
+          Ragnar_${V}_x64.dmg Ragnar-macOS-Intel.dmg
+          Ragnar_${V}_amd64.AppImage Ragnar-Linux-x86_64.AppImage
+          Ragnar_${V}_amd64.deb Ragnar-Linux-amd64.deb
+          Ragnar-${V}-1.x86_64.rpm Ragnar-Linux-x86_64.rpm
+          LIST
+          ls -l
+          gh release upload "$TAG" ./* --repo "$GITHUB_REPOSITORY" --clobber

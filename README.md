@@ -8,7 +8,11 @@
 A fast download manager for Windows, Linux and macOS, with browser integration and video downloads.</p>
 
 <p align="center">
-  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest"><b>Download the latest version</b></a>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Windows-x64-setup.exe"><img src="assets/buttons/windows.svg" width="270" height="64" alt="Download for Windows"></a>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Linux-x86_64.AppImage"><img src="assets/buttons/linux.svg" width="270" height="64" alt="Download for Linux (AppImage)"></a>
+  <br>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-macOS-AppleSilicon.dmg"><img src="assets/buttons/macos-apple-silicon.svg" width="270" height="64" alt="Download for Mac with Apple Silicon"></a>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-macOS-Intel.dmg"><img src="assets/buttons/macos-intel.svg" width="270" height="64" alt="Download for Mac with Intel"></a>
 </p>
 
 ---
@@ -32,18 +36,31 @@ A fast download manager for Windows, Linux and macOS, with browser integration a
 
 ## Download
 
-| System | File |
-|---|---|
-| Windows 10 / 11 | `Ragnar_<version>_x64-setup.exe` (installer) or `…-windows-x64-portable.zip` |
-| macOS 11+ (Apple Silicon) | `Ragnar_<version>_aarch64.dmg` |
-| macOS 11+ (Intel) | `Ragnar_<version>_x64.dmg` |
-| Ubuntu, Debian, Mint | `Ragnar_<version>_amd64.deb` |
-| Fedora, openSUSE | `Ragnar-<version>-1.x86_64.rpm` |
-| Other Linux | `Ragnar_<version>_amd64.AppImage` |
+<p align="center">
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Windows-x64-setup.exe"><img src="assets/buttons/windows.svg" width="270" height="64" alt="Download for Windows"></a>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Linux-x86_64.AppImage"><img src="assets/buttons/linux.svg" width="270" height="64" alt="Download for Linux (AppImage)"></a>
+  <br>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-macOS-AppleSilicon.dmg"><img src="assets/buttons/macos-apple-silicon.svg" width="270" height="64" alt="Download for Mac with Apple Silicon"></a>
+  <a href="https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-macOS-Intel.dmg"><img src="assets/buttons/macos-intel.svg" width="270" height="64" alt="Download for Mac with Intel"></a>
+</p>
 
-All files are on the [Releases page](https://github.com/azeemkhannn/ragnar-downloader/releases/latest).
-The installers are not code-signed yet, so Windows SmartScreen may show *Windows protected your
-PC*: click **More info → Run anyway**.
+**Other formats**
+
+* Windows: [MSI installer](https://github.com/azeemkhannn/ragnar-downloader/releases/latest) ·
+  [portable zip, no install](https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Windows-x64-portable.zip)
+* Ubuntu, Debian, Mint: [.deb](https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Linux-amd64.deb)
+* Fedora, openSUSE: [.rpm](https://github.com/azeemkhannn/ragnar-downloader/releases/latest/download/Ragnar-Linux-x86_64.rpm)
+* Browser extension for Firefox: [addons.mozilla.org](https://addons.mozilla.org/firefox/addon/ragnar-downloader/)
+
+Needs Windows 10 / 11, macOS 11 or newer, or a 64-bit Linux. Not sure which Mac you have? Apple
+menu → **About This Mac**: "Apple M…" is Apple Silicon, "Intel" is Intel.
+
+All versions and checksums are on the [Releases page](https://github.com/azeemkhannn/ragnar-downloader/releases).
+The installers are not code-signed yet:
+
+* **Windows** may show *Windows protected your PC*: click **More info → Run anyway**.
+* **macOS** may say the app can't be opened: right-click it in Applications, choose **Open**, then
+  **Open** again.
 
 ## Guides
 
